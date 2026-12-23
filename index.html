@@ -4,11 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Encurtador de Link</title>
-    <link rel="stylesheet" href="./assests/css/main.css" />
+    <link rel="stylesheet" href="./assets/scss/main.css"/>
+
+    <link rel="shortcut icon" type="image/png" href="./assets/img/link.png"/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
 </head>
 <body>
-    <header><!--Navegação--></header>  
-    <main><!-- Conteúdo Princiapl --></main>
+    <header><!--Navegação--></header> 
+    <main><!-- Conteúdo Princiapl -->
+        <div class="box">
+            <h2 class="title">Encurtador de URL</h2>
+                <div class="box-input">
+                    <input type="text" class="input-url" id="input-url-text" placeholder="Coloque aqui a URL">
+                        <button class="btn">Encurtar</button>
+                            <button class="btn">Copiar</button>
+                </div>
+        </div>
+    </main>
 
     <script type="module" src="./assests/js/app.js"></script>
 
