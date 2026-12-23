@@ -1,0 +1,32 @@
+// _reset.scss
+
+// Aplica box-sizing previsível e zera margens/espaçamentos padrão de todos os elementos
+*, *::before, *::after
+  box-sizing: border-box
+  margin: 0
+  padding: 0
+
+// Garante que o corpo ocupe toda a altura da tela e melhora a legibilidade do texto
+body
+  min-height: 100vh
+  line-height: 1.5
+
+// Torna imagens e SVGs responsivos e remove o espaço extra abaixo deles
+img,
+picture,
+svg
+  display: block
+  max-width: 100%
+
+// Faz com que campos de formulário e botões herdem a fonte do restante da página
+input,
+button,
+textarea,
+select
+  font: inherit
+
+// Remove a cor azul padrão e o sublinhado dos links
+a
+  color: inherit
+  text-decoration: none
+
