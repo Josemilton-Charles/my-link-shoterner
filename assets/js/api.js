@@ -20,6 +20,6 @@ const response = await fetch(REBRANDLY_ENDPOINT, {
 const data = await response.json();
 
 if(!response.ok || !data.shortUrl){
-        throw new Error(data.message || "Não foi possível encurtar o encurta o Link.");
+        throw new Error(data.message || "Não foi possível encurtar o Link.");
     } return data;
 }
