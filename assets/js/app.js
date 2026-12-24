@@ -6,6 +6,7 @@ export async function encurtarUrl(){
     // validar se o link existe
     if(!url){
         alert("Adicione uma URL por favor!");
+        inputUrl.focus();
         return;
     }
 
