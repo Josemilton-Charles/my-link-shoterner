@@ -28,8 +28,71 @@ a {
   text-decoration: none;
 }
 
+@font-face {
+  font-family: "Poppins";
+  src: url("../fonts/Poppins/Poppins-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("../fonts/Poppins/Poppins-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("../fonts/Poppins/Poppins-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("../fonts/Poppins/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("../fonts/Poppins/Poppins-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("../fonts/Poppins/Poppins-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("../fonts/Poppins/Poppins-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("../fonts/Poppins/Poppins-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("../fonts/Poppins/Poppins-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
 body {
-  font-family: "Open Sans", sans-serif;
+  font-family: "Open Sans";
   display: flex;
   align-items: center;
   justify-content: center;
@@ -57,9 +120,22 @@ main {
 }
 
 .title {
+  font-family: "Poppins", sans-serif;
   font-size: 35px;
   margin-bottom: 30px;
   color: white;
+}
+
+h3 {
+  width: 100%;
+  display: block;
+  position: relative;
+  top: -10px;
+  font-family: "Poppins", sans-serif;
+  font-size: 35px;
+  font-weight: 800;
+  text-align: center;
+  color: #ffffff;
 }
 
 .box-input {
@@ -92,4 +168,230 @@ main {
 .btn:hover {
   transition: 0.5s;
   background-color: #ffd32a;
+}
+
+@media (min-width: 360px) and (max-width: 770px) {
+  body {
+    background-color: #1D4DD5;
+  }
+  main {
+    width: 100%;
+    height: 270px;
+    position: fixed;
+    top: 340px;
+  }
+  .box {
+    position: fixed;
+    top: 515px;
+    width: 90%;
+    height: 270px;
+    background-color: rgba(209, 210, 213, 0.1647058824);
+  }
+  .logo {
+    background-color: #070F22;
+    width: 100%;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    gap: px;
+    z-index: 100;
+  }
+  .title {
+    margin-bottom: 0;
+    font-weight: 900;
+    font-size: 35px;
+    text-transform: uppercase;
+  }
+  .span-1 {
+    color: #2563EB;
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-size: 35px;
+    text-transform: uppercase;
+  }
+  h2 {
+    display: flex;
+    position: fixed;
+    top: 110px;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 28px;
+    font-weight: 900;
+    text-align: justify;
+    padding: 30px;
+    line-height: 0.99;
+    text-shadow: 1px 20px 25px rgba(0, 0, 0, 0.3);
+  }
+  h3 {
+    display: none;
+  }
+  .description {
+    width: 100%;
+    display: block;
+    margin-inline: 0;
+    margin-top: auto;
+    padding: 18px;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: justify;
+    overflow-wrap: break-word;
+    word-break: normal;
+    color: #ffffff;
+    position: fixed;
+    top: 230px;
+  }
+  .span-0 {
+    color: #60a5fa;
+    cursor: pointer;
+  }
+  .box-input {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+  .input-url {
+    width: 100%;
+  }
+  .btn {
+    background-color: #070f22;
+    color: #ffffff;
+    width: 100%;
+  }
+  .footer-text {
+    width: 100%;
+    display: flex;
+    position: fixed;
+    justify-content: center;
+    padding: 18px;
+    top: 680px;
+    color: #ffffff;
+    font-size: 16px;
+    text-shadow: 2px 5px 5px rgba(0, 0, 0, 0.3);
+    text-align: center;
+  }
+}
+@media (min-width: 769px) and (max-width: 3840px) {
+  .title {
+    display: none;
+  }
+  .span-1 {
+    display: none;
+  }
+  h2 {
+    display: none;
+  }
+  .footer-text {
+    display: none;
+  }
+  .description {
+    display: none;
+  }
+}
+@media (min-width: 10px) and (max-width: 359px) {
+  body {
+    background-color: #1D4DD5;
+  }
+  main {
+    width: 100%;
+    height: 270px;
+    position: fixed;
+    top: 340px;
+  }
+  .box {
+    position: fixed;
+    top: 515px;
+    width: 90%;
+    height: 270px;
+    background-color: rgba(209, 210, 213, 0.1647058824);
+  }
+  .logo {
+    background-color: #070F22;
+    width: 100%;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    gap: px;
+    z-index: 100;
+  }
+  .title {
+    margin-bottom: 0;
+    font-weight: 900;
+    font-size: 35px;
+    text-transform: uppercase;
+  }
+  .span-1 {
+    color: #2563EB;
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-size: 35px;
+    text-transform: uppercase;
+  }
+  h2 {
+    display: flex;
+    position: fixed;
+    top: 110px;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 28px;
+    font-weight: 900;
+    text-align: justify;
+    padding: 30px;
+    line-height: 0.99;
+    text-shadow: 1px 20px 25px rgba(0, 0, 0, 0.3);
+  }
+  h3 {
+    display: none;
+  }
+  .description {
+    width: 100%;
+    display: block;
+    margin-inline: 0;
+    margin-top: auto;
+    padding: 18px;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: justify;
+    overflow-wrap: break-word;
+    word-break: normal;
+    color: #ffffff;
+    position: fixed;
+    top: 230px;
+  }
+  .span-0 {
+    color: #60a5fa;
+    cursor: pointer;
+  }
+  .box-input {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+  .input-url {
+    width: 100%;
+  }
+  .btn {
+    background-color: #070f22;
+    color: #ffffff;
+    width: 100%;
+  }
+  .footer-text {
+    width: 100%;
+    display: flex;
+    position: fixed;
+    justify-content: center;
+    padding: 18px;
+    top: 680px;
+    color: #ffffff;
+    font-size: 16px;
+    text-shadow: 2px 5px 5px rgba(0, 0, 0, 0.3);
+    text-align: center;
+  }
 }/*# sourceMappingURL=main.css.map */

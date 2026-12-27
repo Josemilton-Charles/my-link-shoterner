@@ -1,0 +1,22 @@
+//Esse trecho usa a sintaxe indentada do Sass (.sass, sem chaves nem ponto e vírgula)
+//para automatizar o carregamento de uma família tipográfica local — no caso, a Poppins — evitando
+//que tenhamos que escrever nove blocos @font-face repetitivos na mão.
+
+//Parte 1: O mapa de pesos ($pesos-da-fonte)
+//Cria um map (estrutura chave/valor) associando cada peso numérico (100 a 900) ao sufixo do arquivo .ttf correspondente.
+
+$pesos-da-fonte: (100: 'Thin', 200: 'ExtraLight', 300: 'Light', 400: 'Regular', 500: 'Medium', 600: 'SemiBold', 700: 'Bold', 800: 'ExtraBold', 900: 'Black')
+
+//Parte 2: O loop @each gerando os @font-face
+
+@each $peso, $nome-arquivo in $pesos-da-fonte                                           //Mapa (dicionário) que guarda todos os pares de ligação entre o número do peso e o sufixo do arquivo. Na hora em que o @each roda, ele vai pegando cada par e jogando nas variáveis temporárias $peso e $nome-arquivo
+    @font-face                                                                          //Diz ao navegador onde está o arquivo e quais são as características
+        font-family: 'Poppins'                                                          //Difine o nome da família dessa fonte que está sendo usada
+        src: url('../fonts/Poppins/Poppins-#{$nome-arquivo}.ttf') format('truetype')    //Aponta a origem da fonte e diz ao navegador o formato da fonte - format('truetype')
+        font-weight: $peso
+        font-style: normal
+        font-display: swap
+
+//Parte 3: Variável de conveniência
+
+$fonte-principal: 'Poppins', sans-serif                                                 //Aponta qual família usar naquele seletor
