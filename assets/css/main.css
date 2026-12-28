@@ -96,27 +96,19 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #1e272e;
-  width: 100vw;
-  height: 100vh;
-}
-
-main {
-  width: 80%;
-  display: flex;
-  justify-content: center;
+  background-color: #0b8395;
 }
 
 .box {
-  background-color: #242e36;
+  background-color: #0e4d68;
+  position: relative;
   display: flex;
+  flex-wrap: nowrap;
   align-items: center;
   justify-content: center;
-  flex-direction: column;
-  width: 100%;
-  height: 300px;
-  margin-top: -100px;
-  border-radius: 15px;
+  width: 65%;
+  height: 350px;
+  border-radius: 10px;
 }
 
 .title {
@@ -127,29 +119,30 @@ main {
 }
 
 h3 {
-  width: 100%;
-  display: block;
-  position: relative;
-  top: -10px;
+  position: absolute;
+  top: 80px;
   font-family: "Poppins", sans-serif;
   font-size: 35px;
   font-weight: 800;
   text-align: center;
-  color: #ffffff;
+  color: #fed068;
+  text-shadow: 1px 20px 25px rgba(0, 0, 0, 0.3);
 }
 
 .box-input {
-  padding: 20px;
-  width: 90%;
+  margin-top: 10px;
+  width: 80%;
+  height: 100px;
   display: flex;
-  justify-content: center;
+  align-items: center;
+  justify-content: space-around;
 }
 
 .input-url {
   padding: 12px 20px;
   text-align: center;
   outline: transparent;
-  width: 40%;
+  width: 60%;
   border-radius: 50px;
   font-size: 20px;
   color: #1e272e;
@@ -160,9 +153,10 @@ h3 {
   width: 170px;
   margin-left: 10px;
   border-radius: 50px;
-  background-color: #fae800;
+  border: solid 2px #ffffff;
+  background-color: #0e4d68;
   font-size: 20px;
-  color: #1e272e;
+  color: #fed068;
 }
 
 .btn:hover {
@@ -170,58 +164,51 @@ h3 {
   background-color: #ffd32a;
 }
 
-@media (min-width: 360px) and (max-width: 770px) {
+@media (max-width: 768px) {
   body {
     background-color: #1D4DD5;
   }
-  main {
-    width: 100%;
-    height: 270px;
-    position: fixed;
-    top: 340px;
-  }
   .box {
-    position: fixed;
-    top: 515px;
-    width: 90%;
-    height: 270px;
+    position: relative;
+    top: 130px;
+    width: 85%;
+    height: 300px;
     background-color: rgba(209, 210, 213, 0.1647058824);
   }
   .logo {
-    background-color: #070F22;
+    background-color: rgba(0, 0, 0, 0.3176470588);
     width: 100%;
-    padding: 30px;
+    padding: 20px;
     display: flex;
     align-items: center;
     justify-content: center;
     position: fixed;
     top: 0;
-    gap: px;
+    gap: 5px;
     z-index: 100;
   }
   .title {
     margin-bottom: 0;
     font-weight: 900;
-    font-size: 35px;
+    font-size: 45px;
     text-transform: uppercase;
   }
   .span-1 {
     color: #2563EB;
     font-family: "Poppins", sans-serif;
     font-weight: 900;
-    font-size: 35px;
+    font-size: 45px;
     text-transform: uppercase;
   }
   h2 {
-    display: flex;
+    width: 85%;
     position: fixed;
-    top: 110px;
+    top: 125px;
     color: #ffffff;
     font-family: "Poppins", sans-serif;
-    font-size: 28px;
+    font-size: 30px;
     font-weight: 900;
-    text-align: justify;
-    padding: 30px;
+    text-align: center;
     line-height: 0.99;
     text-shadow: 1px 20px 25px rgba(0, 0, 0, 0.3);
   }
@@ -229,169 +216,60 @@ h3 {
     display: none;
   }
   .description {
-    width: 100%;
-    display: block;
-    margin-inline: 0;
-    margin-top: auto;
-    padding: 18px;
-    font-size: 16px;
-    line-height: 1.5;
-    text-align: justify;
-    overflow-wrap: break-word;
-    word-break: normal;
-    color: #ffffff;
     position: fixed;
-    top: 230px;
-  }
-  .span-0 {
-    color: #60a5fa;
-    cursor: pointer;
-  }
-  .box-input {
-    width: 100%;
-    flex-direction: column;
-    align-items: center;
-    gap: 5px;
-  }
-  .input-url {
-    width: 100%;
-  }
-  .btn {
-    background-color: #070f22;
-    color: #ffffff;
-    width: 100%;
-  }
-  .footer-text {
-    width: 100%;
-    display: flex;
-    position: fixed;
-    justify-content: center;
-    padding: 18px;
-    top: 680px;
-    color: #ffffff;
-    font-size: 16px;
-    text-shadow: 2px 5px 5px rgba(0, 0, 0, 0.3);
-    text-align: center;
-  }
-}
-@media (min-width: 769px) and (max-width: 3840px) {
-  .title {
-    display: none;
-  }
-  .span-1 {
-    display: none;
-  }
-  h2 {
-    display: none;
-  }
-  .footer-text {
-    display: none;
-  }
-  .description {
-    display: none;
-  }
-}
-@media (min-width: 10px) and (max-width: 359px) {
-  body {
-    background-color: #1D4DD5;
-  }
-  main {
-    width: 100%;
-    height: 270px;
-    position: fixed;
-    top: 340px;
-  }
-  .box {
-    position: fixed;
-    top: 515px;
+    top: 265px;
     width: 90%;
-    height: 270px;
-    background-color: rgba(209, 210, 213, 0.1647058824);
-  }
-  .logo {
-    background-color: #070F22;
-    width: 100%;
-    padding: 30px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: fixed;
-    top: 0;
-    gap: px;
-    z-index: 100;
-  }
-  .title {
-    margin-bottom: 0;
-    font-weight: 900;
-    font-size: 35px;
-    text-transform: uppercase;
-  }
-  .span-1 {
-    color: #2563EB;
-    font-family: "Poppins", sans-serif;
-    font-weight: 900;
-    font-size: 35px;
-    text-transform: uppercase;
-  }
-  h2 {
-    display: flex;
-    position: fixed;
-    top: 110px;
-    color: #ffffff;
-    font-family: "Poppins", sans-serif;
-    font-size: 28px;
-    font-weight: 900;
-    text-align: justify;
-    padding: 30px;
-    line-height: 0.99;
-    text-shadow: 1px 20px 25px rgba(0, 0, 0, 0.3);
-  }
-  h3 {
-    display: none;
-  }
-  .description {
-    width: 100%;
-    display: block;
-    margin-inline: 0;
-    margin-top: auto;
-    padding: 18px;
-    font-size: 16px;
+    font-size: 18px;
     line-height: 1.5;
     text-align: justify;
-    overflow-wrap: break-word;
-    word-break: normal;
     color: #ffffff;
-    position: fixed;
-    top: 230px;
   }
   .span-0 {
     color: #60a5fa;
     cursor: pointer;
   }
   .box-input {
-    width: 100%;
+    width: 90%;
+    position: relative;
+    top: -55px;
     flex-direction: column;
     align-items: center;
     gap: 5px;
   }
   .input-url {
-    width: 100%;
+    width: 80%;
   }
   .btn {
     background-color: #070f22;
     color: #ffffff;
-    width: 100%;
+    width: 80%;
   }
   .footer-text {
     width: 100%;
-    display: flex;
-    position: fixed;
+    position: absolute;
     justify-content: center;
     padding: 18px;
-    top: 680px;
+    top: 780px;
     color: #ffffff;
     font-size: 16px;
     text-shadow: 2px 5px 5px rgba(0, 0, 0, 0.3);
     text-align: center;
+  }
+}
+@media (min-width: 769px) and (max-width: 3948px) {
+  .title {
+    display: none;
+  }
+  .span-1 {
+    display: none;
+  }
+  h2 {
+    display: none;
+  }
+  .footer-text {
+    display: none;
+  }
+  .description {
+    display: none;
   }
 }/*# sourceMappingURL=main.css.map */
