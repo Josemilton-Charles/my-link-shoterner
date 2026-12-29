@@ -1,67 +1,75 @@
 // // Estilização base do corpo da página ( body )
-// @use "variable"
+@use "variable"
 
-// body
-//     font-family: 'Open Sans'
-//     display: flex
-//     align-items: center
-//     justify-content: center
-//     background-color: #0b8395
+body
+    display: flex
+    align-items: center
+    justify-content: center
+    flex-direction: column
+    font-family: 'Open Sans'
+    position: relative
+    background-color: #dea000 //#0b8395
 
-// .box
-//     background-color:#0e4d68
-//     position: relative
-//     display: flex
-//     flex-wrap: nowrap
-//     align-items: center
-//     justify-content: center
-//     width: 65%
-//     height: 350px
-//     border-radius: 10px
+h3
+    //background-color: #dea000
+    position: relative
+    top: 130px
+    font-family: variable.$fonte-principal
+    font-size: 55px
+    font-weight: 800
+    color: #112A46
+    text-shadow: 1px 20px 25px rgba(0, 0, 0, 0.3)
+    -webkit-text-stroke: 0.8px white
+    z-index: 100
 
-// .title-1
-//     font-family: variable.$fonte-principal
-//     font-size: 35px
-//     margin-bottom: 30px
-//     color: white
+.box
+    //background-color:#0e4d68
+    position: relative
+    display: flex
+    flex-wrap: nowrap
+    align-items: center
+    justify-content: center
+    width: 70%
+    height: 350px
+    border-radius: 10px
 
-// h3
-//     position: absolute
-//     top: 80px
-//     font-family: variable.$fonte-principal
-//     font-size: 35px
-//     font-weight: 800
-//     text-align: center
-//     color: #fed068
-//     text-shadow: 1px 20px 25px rgba(0, 0, 0, 0.3)
+.title-1
+    font-family: variable.$fonte-principal
+    font-size: 35px
+    margin-bottom: 30px
+    color: white
 
-// .box-input
-//     margin-top: 10px
-//     width: 80%
-//     height: 100px
-//     display: flex
-//     align-items: center
-//     justify-content: space-around
+.box-input
+    margin-top: 10px
+    width: 80%
+    height: 100px
+    display: flex
+    align-items: center
+    justify-content: space-around
 
-// .input-url
-//     padding: 12px 20px
-//     text-align: center
-//     outline: transparent
-//     width: 60%
-//     border-radius: 50px
-//     font-size: 20px
-//     color: #1e272e
+.input-url
+    padding: 12px 20px
+    text-align: center
+    outline: transparent
+    width: 60%
+    border-radius: 50px
+    font-size: 20px
+    color: #1e272e
+    border: solid 2px #0e4d68
+    box-shadow: 2px 12px 14px rgba(0, 0, 0, 0.2)
 
-// .btn
-//     padding: 15px 20px
-//     width: 170px
-//     margin-left: 10px
-//     border-radius: 50px
-//     border: solid 2px #ffffff
-//     background-color: #0e4d68
-//     font-size: 20px
-//     color: #fed068
+.btn
+    padding: 15px 20px
+    width: 170px
+    margin-left: 10px
+    border-radius: 50px
+    border: solid 2px #ffffff
+    background-color: #ffffff
+    font-size: 20px
+    color: #112A46
+    box-shadow: 2px 12px 14px rgba(0, 0, 0, 0.2)
 
-// .btn:hover
-//     transition: 0.5s
-//     background-color: #ffd32a
+.btn:hover
+    transition: 0.5s
+    background-color: #0e4d68
+    color: #ffffff
